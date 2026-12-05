@@ -1,0 +1,38 @@
+[
+  {
+    "name": "API et base de données",
+    "url": "https://nuitdencre.fr/api/health",
+    "icon": "https://icons.duckduckgo.com/ip3/nuitdencre.fr.ico",
+    "slug": "api-et-base-de-donnees",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 483,
+    "timeDay": 483,
+    "timeWeek": 483,
+    "timeMonth": 483,
+    "timeYear": 483,
+    "dailyMinutesDown": {}
+  },
+  {
+    "name": "Site",
+    "url": "https://nuitdencre.fr",
+    "icon": "https://icons.duckduckgo.com/ip3/nuitdencre.fr.ico",
+    "slug": "site",
+    "status": "up",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 358,
+    "timeDay": 358,
+    "timeWeek": 358,
+    "timeMonth": 358,
+    "timeYear": 358,
+    "dailyMinutesDown": {}
+  }
+]
