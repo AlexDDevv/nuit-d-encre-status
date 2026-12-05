@@ -1,31 +1,36 @@
-# Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+# Supervision de Nuit d'Encre (https://github.com/upptime/upptime).
+# À placer à la racine du dépôt créé depuis le modèle upptime/upptime.
+
+owner: AlexDDevv
+repo: nuit-d-encre-status
+user-agent: AlexDDevv
 
 sites:
-  - name: Google
-    url: https://www.google.com
-  - name: Wikipedia
-    url: https://en.wikipedia.org
-  - name: Hacker News
-    url: https://news.ycombinator.com
-  - name: Secret Site
-    url: $SECRET_SITE
+    # Back + base : /api/health répond 200 {"status":"ok"}, ou 503 si la
+    # base ne répond pas (le 503 suffit à marquer la panne).
+    - name: API et base de données
+      url: https://nuitdencre.fr/api/health
+      expectedStatusCodes:
+          - 200
+      __dangerous__body_down_if_text_missing: '"status":"ok"'
+      maxResponseTime: 5000
+    # Front : nginx, certificat HTTPS, build servi.
+    - name: Site
+      url: https://nuitdencre.fr
+      maxResponseTime: 5000
+
+# Une issue est ouverte par panne, assignée ici : GitHub envoie l'email.
+assignees:
+    - AlexDDevv
 
 status-website:
-  # Add your custom domain name, or remove the `cname` line if you don't have a domain
-  # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  cname: demo.upptime.js.org
-  # baseUrl: /your-repo-name
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
-  name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
-  introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
-  navbar:
-    - title: Status
-      href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
-
-# Upptime also supports notifications, assigning issues, and more
-# See https://upptime.js.org/docs/configuration
+    baseUrl: /nuit-d-encre-status
+    name: Nuit d'Encre · Statut
+    introTitle: "Disponibilité de Nuit d'Encre"
+    introMessage: "Vérifié toutes les 5 minutes depuis GitHub Actions."
+    navbar:
+        - title: Nuit d'Encre
+          href: https://nuitdencre.fr
+        - title: Code source
+          href: https://github.com/AlexDDevv/Nuit-d-Encre
+    theme: dark
